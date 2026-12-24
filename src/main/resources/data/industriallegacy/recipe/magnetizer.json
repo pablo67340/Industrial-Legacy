@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RFR",
+    "RMR",
+    "RFR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "F": "industriallegacy:iron_fence",
+    "M": "industriallegacy:machine"
+  },
+  "result": {
+    "id": "industriallegacy:magnetizer",
+    "count": 1
+  }
+}

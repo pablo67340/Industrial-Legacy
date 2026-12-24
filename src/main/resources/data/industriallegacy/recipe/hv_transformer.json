@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "CED",
+    " c "
+  ],
+  "key": {
+    "c": "industriallegacy:triple_insulated_iron_cable",
+    "C": "industriallegacy:circuit",
+    "E": "industriallegacy:mv_transformer",
+    "D": "industriallegacy:energy_crystal"
+  },
+  "result": {
+    "id": "industriallegacy:hv_transformer",
+    "count": 1
+  }
+}

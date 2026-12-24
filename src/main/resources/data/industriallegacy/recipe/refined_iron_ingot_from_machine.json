@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:machine"
+  ],
+  "result": {
+    "id": "industriallegacy:refined_iron_ingot",
+    "count": 8
+  }
+}

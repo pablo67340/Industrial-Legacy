@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "industriallegacy:rubber_log",
+    "industriallegacy:rubber_wood",
+    "industriallegacy:stripped_rubber_log",
+    "industriallegacy:stripped_rubber_wood",
+    "industriallegacy:rubber_planks",
+    "industriallegacy:rubber_stairs",
+    "industriallegacy:rubber_slab",
+    "industriallegacy:rubber_fence",
+    "industriallegacy:rubber_fence_gate",
+    "industriallegacy:rubber_door",
+    "industriallegacy:rubber_trapdoor",
+    "industriallegacy:rubber_pressure_plate",
+    "industriallegacy:rubber_button",
+    "industriallegacy:scaffold"
+  ]
+}

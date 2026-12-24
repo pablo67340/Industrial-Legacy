@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "I I",
+    "ITI"
+  ],
+  "key": {
+    "I": "#c:ingots/refined_iron",
+    "T": "industriallegacy:treetap"
+  },
+  "result": {
+    "id": "industriallegacy:mining_pipe",
+    "count": 8
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_side",
+  "textures": {
+    "texture": "industriallegacy:block/rubber_planks"
+  }
+}

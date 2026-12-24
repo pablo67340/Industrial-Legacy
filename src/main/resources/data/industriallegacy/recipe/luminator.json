@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "GTG",
+    "GGG"
+  ],
+  "key": {
+    "I": "#c:ingots/refined_iron",
+    "C": "industriallegacy:insulated_copper_cable",
+    "G": "minecraft:glass",
+    "T": "industriallegacy:tin_cable"
+  },
+  "result": {
+    "id": "industriallegacy:luminator",
+    "count": 8
+  }
+}

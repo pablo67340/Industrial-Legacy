@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "industriallegacy:block/solar_generator"
+    },
+    "active=true,facing=north": {
+      "model": "industriallegacy:block/solar_generator"
+    },
+    "active=false,facing=east": {
+      "model": "industriallegacy:block/solar_generator",
+      "y": 90
+    },
+    "active=true,facing=east": {
+      "model": "industriallegacy:block/solar_generator",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "industriallegacy:block/solar_generator",
+      "y": 180
+    },
+    "active=true,facing=south": {
+      "model": "industriallegacy:block/solar_generator",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "industriallegacy:block/solar_generator",
+      "y": 270
+    },
+    "active=true,facing=west": {
+      "model": "industriallegacy:block/solar_generator",
+      "y": 270
+    },
+    "active=false,facing=up": {
+      "model": "industriallegacy:block/solar_generator"
+    },
+    "active=true,facing=up": {
+      "model": "industriallegacy:block/solar_generator"
+    },
+    "active=false,facing=down": {
+      "model": "industriallegacy:block/solar_generator"
+    },
+    "active=true,facing=down": {
+      "model": "industriallegacy:block/solar_generator"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/extractor_side",
+    "north": "industriallegacy:block/extractor_front_active",
+    "south": "industriallegacy:block/extractor_side",
+    "east": "industriallegacy:block/extractor_side",
+    "west": "industriallegacy:block/extractor_side",
+    "up": "industriallegacy:block/extractor_top",
+    "down": "industriallegacy:block/extractor_top"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "industriallegacy:block/lv_solar_array"
+    },
+    "active=true,facing=north": {
+      "model": "industriallegacy:block/lv_solar_array"
+    },
+    "active=false,facing=east": {
+      "model": "industriallegacy:block/lv_solar_array",
+      "y": 90
+    },
+    "active=true,facing=east": {
+      "model": "industriallegacy:block/lv_solar_array",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "industriallegacy:block/lv_solar_array",
+      "y": 180
+    },
+    "active=true,facing=south": {
+      "model": "industriallegacy:block/lv_solar_array",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "industriallegacy:block/lv_solar_array",
+      "y": 270
+    },
+    "active=true,facing=west": {
+      "model": "industriallegacy:block/lv_solar_array",
+      "y": 270
+    },
+    "active=false,facing=up": {
+      "model": "industriallegacy:block/lv_solar_array"
+    },
+    "active=true,facing=up": {
+      "model": "industriallegacy:block/lv_solar_array"
+    },
+    "active=false,facing=down": {
+      "model": "industriallegacy:block/lv_solar_array"
+    },
+    "active=true,facing=down": {
+      "model": "industriallegacy:block/lv_solar_array"
+    }
+  }
+}

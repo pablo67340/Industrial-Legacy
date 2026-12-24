@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description_json}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "license": "${mod_license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.industriallegacy.IndustrialLegacy"
+    ],
+    "client": [
+      "com.industriallegacy.client.IndustrialLegacyClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_range}",
+    "minecraft": "${minecraft_range}",
+    "java": ">=${java}",
+    "fabric-api": "*"
+  }
+}

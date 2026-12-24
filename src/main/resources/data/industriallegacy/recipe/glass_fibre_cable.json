@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "RDR",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "R": "minecraft:redstone",
+    "D": [
+      "minecraft:diamond",
+      "industriallegacy:industrial_diamond"
+    ]
+  },
+  "result": {
+    "id": "industriallegacy:glass_fibre_cable",
+    "count": 4
+  }
+}

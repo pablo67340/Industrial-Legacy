@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "RFR"
+  ],
+  "key": {
+    "C": "industriallegacy:circuit",
+    "R": "minecraft:redstone",
+    "F": "industriallegacy:iron_furnace"
+  },
+  "result": {
+    "id": "industriallegacy:electric_furnace",
+    "count": 1
+  }
+}

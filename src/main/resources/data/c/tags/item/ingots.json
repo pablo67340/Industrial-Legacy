@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:ingots/refined_iron",
+    "#c:ingots/tin",
+    "#c:ingots/bronze",
+    "#c:ingots/silver",
+    "#c:ingots/uranium"
+  ]
+}

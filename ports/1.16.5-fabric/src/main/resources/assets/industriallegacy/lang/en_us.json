@@ -1,0 +1,15 @@
+{
+  "itemGroup.industriallegacy": "Industrial Legacy",
+  "block.industriallegacy.tin_ore": "Tin Ore",
+  "block.industriallegacy.uranium_ore": "Uranium Ore",
+  "block.industriallegacy.tin_block": "Tin Block",
+  "block.industriallegacy.bronze_block": "Bronze Block",
+  "block.industriallegacy.silver_block": "Silver Block",
+  "block.industriallegacy.uranium_block": "Uranium Block",
+  "item.industriallegacy.refined_iron_ingot": "Refined Iron",
+  "item.industriallegacy.tin_ingot": "Tin Ingot",
+  "item.industriallegacy.bronze_ingot": "Bronze Ingot",
+  "item.industriallegacy.silver_ingot": "Silver Ingot",
+  "item.industriallegacy.uranium_ingot": "Refined Uranium",
+  "item.industriallegacy.mixed_metal_ingot": "Mixed Metal Ingot"
+}

@@ -1,0 +1,646 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "west": "false",
+        "up": "false",
+        "down": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_end"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "false",
+            "east": "true",
+            "active": "false"
+          },
+          {
+            "north": "false",
+            "west": "true",
+            "active": "false"
+          },
+          {
+            "north": "false",
+            "up": "true",
+            "active": "false"
+          },
+          {
+            "north": "false",
+            "down": "true",
+            "active": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_face"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_side"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "down": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_end",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "false",
+            "north": "true",
+            "active": "false"
+          },
+          {
+            "east": "false",
+            "south": "true",
+            "active": "false"
+          },
+          {
+            "east": "false",
+            "up": "true",
+            "active": "false"
+          },
+          {
+            "east": "false",
+            "down": "true",
+            "active": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_face",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "west": "false",
+        "up": "false",
+        "down": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_end",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "false",
+            "east": "true",
+            "active": "false"
+          },
+          {
+            "south": "false",
+            "west": "true",
+            "active": "false"
+          },
+          {
+            "south": "false",
+            "up": "true",
+            "active": "false"
+          },
+          {
+            "south": "false",
+            "down": "true",
+            "active": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_face",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "down": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_end",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "west": "false",
+            "north": "true",
+            "active": "false"
+          },
+          {
+            "west": "false",
+            "south": "true",
+            "active": "false"
+          },
+          {
+            "west": "false",
+            "up": "true",
+            "active": "false"
+          },
+          {
+            "west": "false",
+            "down": "true",
+            "active": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_face",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_end",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "up": "false",
+            "north": "true",
+            "active": "false"
+          },
+          {
+            "up": "false",
+            "south": "true",
+            "active": "false"
+          },
+          {
+            "up": "false",
+            "east": "true",
+            "active": "false"
+          },
+          {
+            "up": "false",
+            "west": "true",
+            "active": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_face",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_side",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "down": "false",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_end",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "north": "true",
+            "active": "false"
+          },
+          {
+            "down": "false",
+            "south": "true",
+            "active": "false"
+          },
+          {
+            "down": "false",
+            "east": "true",
+            "active": "false"
+          },
+          {
+            "down": "false",
+            "west": "true",
+            "active": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_core_face",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_side",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "west": "false",
+        "up": "false",
+        "down": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_end"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "false",
+            "east": "true",
+            "active": "true"
+          },
+          {
+            "north": "false",
+            "west": "true",
+            "active": "true"
+          },
+          {
+            "north": "false",
+            "up": "true",
+            "active": "true"
+          },
+          {
+            "north": "false",
+            "down": "true",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_face"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_side"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "down": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_end",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "false",
+            "north": "true",
+            "active": "true"
+          },
+          {
+            "east": "false",
+            "south": "true",
+            "active": "true"
+          },
+          {
+            "east": "false",
+            "up": "true",
+            "active": "true"
+          },
+          {
+            "east": "false",
+            "down": "true",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_face",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "west": "false",
+        "up": "false",
+        "down": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_end",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "false",
+            "east": "true",
+            "active": "true"
+          },
+          {
+            "south": "false",
+            "west": "true",
+            "active": "true"
+          },
+          {
+            "south": "false",
+            "up": "true",
+            "active": "true"
+          },
+          {
+            "south": "false",
+            "down": "true",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_face",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "down": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_end",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "west": "false",
+            "north": "true",
+            "active": "true"
+          },
+          {
+            "west": "false",
+            "south": "true",
+            "active": "true"
+          },
+          {
+            "west": "false",
+            "up": "true",
+            "active": "true"
+          },
+          {
+            "west": "false",
+            "down": "true",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_face",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_end",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "up": "false",
+            "north": "true",
+            "active": "true"
+          },
+          {
+            "up": "false",
+            "south": "true",
+            "active": "true"
+          },
+          {
+            "up": "false",
+            "east": "true",
+            "active": "true"
+          },
+          {
+            "up": "false",
+            "west": "true",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_face",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_side",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "down": "false",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_end",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "north": "true",
+            "active": "true"
+          },
+          {
+            "down": "false",
+            "south": "true",
+            "active": "true"
+          },
+          {
+            "down": "false",
+            "east": "true",
+            "active": "true"
+          },
+          {
+            "down": "false",
+            "west": "true",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_core_face",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/detector_cable_on_side",
+        "x": 90
+      }
+    }
+  ]
+}

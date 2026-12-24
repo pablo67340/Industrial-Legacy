@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LCL",
+    "LDL",
+    "LCL"
+  ],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "C": "industriallegacy:circuit",
+    "D": "industriallegacy:energy_crystal"
+  },
+  "result": {
+    "id": "industriallegacy:lapotron_crystal",
+    "count": 1
+  }
+}

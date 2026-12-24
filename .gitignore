@@ -1,0 +1,42 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+.kotlin
+
+# other
+eclipse
+run
+
+# Files from Forge MDK
+forge*changelog.txt
+
+# Reference material from other mods is never committed
+reference/
+
+# Local-only dev-time jars and tooling
+libs/
+tools/
+
+# Built release jars are published as GitHub release assets instead
+releases/
+
+*.log
+__pycache__/
+
+# vscode
+.vscode

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "industriallegacy:bronze_helmet",
+    "industriallegacy:bronze_chestplate",
+    "industriallegacy:bronze_leggings",
+    "industriallegacy:bronze_boots"
+  ]
+}

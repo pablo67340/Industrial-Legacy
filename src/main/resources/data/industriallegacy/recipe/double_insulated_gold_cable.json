@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:insulated_gold_cable",
+    "industriallegacy:rubber"
+  ],
+  "result": {
+    "id": "industriallegacy:double_insulated_gold_cable",
+    "count": 1
+  }
+}

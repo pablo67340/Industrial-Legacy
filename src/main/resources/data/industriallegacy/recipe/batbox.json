@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PCP",
+    "BBB",
+    "PPP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "C": "industriallegacy:insulated_copper_cable",
+    "B": "industriallegacy:re_battery"
+  },
+  "result": {
+    "id": "industriallegacy:batbox",
+    "count": 1
+  }
+}

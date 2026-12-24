@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "industriallegacy:tin_block"
+    }
+  ],
+  "result": {
+    "item": "industriallegacy:tin_ingot",
+    "count": 9
+  }
+}

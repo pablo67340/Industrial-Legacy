@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/rubber_log",
+    "north": "industriallegacy:block/rubber_log_dry",
+    "south": "industriallegacy:block/rubber_log",
+    "east": "industriallegacy:block/rubber_log",
+    "west": "industriallegacy:block/rubber_log",
+    "up": "industriallegacy:block/rubber_log_top",
+    "down": "industriallegacy:block/rubber_log_top"
+  }
+}

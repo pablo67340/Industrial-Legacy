@@ -1,0 +1,28 @@
+{
+  "feature": "industriallegacy:ore_tin_small",
+  "placement": [
+    {
+      "type": "industriallegacy:config_count",
+      "ore": "tin",
+      "count": 54
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:trapezoid",
+        "min_inclusive": {
+          "absolute": -64
+        },
+        "max_inclusive": {
+          "absolute": 80
+        }
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

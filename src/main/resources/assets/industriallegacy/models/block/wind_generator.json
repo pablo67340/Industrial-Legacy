@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/wind_generator_side",
+    "north": "industriallegacy:block/wind_generator_front",
+    "south": "industriallegacy:block/wind_generator_side",
+    "east": "industriallegacy:block/wind_generator_side",
+    "west": "industriallegacy:block/wind_generator_side",
+    "up": "industriallegacy:block/wind_generator_top",
+    "down": "industriallegacy:block/wind_generator_top"
+  }
+}

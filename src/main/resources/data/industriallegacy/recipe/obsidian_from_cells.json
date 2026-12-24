@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:water_cell",
+    "industriallegacy:water_cell",
+    "industriallegacy:lava_cell",
+    "industriallegacy:lava_cell"
+  ],
+  "result": {
+    "id": "minecraft:obsidian",
+    "count": 1
+  }
+}

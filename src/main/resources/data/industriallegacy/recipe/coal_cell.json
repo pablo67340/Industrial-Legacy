@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:empty_cell",
+    "industriallegacy:compressed_hydrated_coal"
+  ],
+  "result": {
+    "id": "industriallegacy:coal_cell",
+    "count": 1
+  }
+}

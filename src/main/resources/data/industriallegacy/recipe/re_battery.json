@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " C ",
+    "TRT",
+    "TRT"
+  ],
+  "key": {
+    "C": "industriallegacy:insulated_copper_cable",
+    "T": "#c:ingots/tin",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "industriallegacy:re_battery",
+    "count": 1
+  }
+}

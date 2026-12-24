@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/batbox_side",
+    "north": "industriallegacy:block/batbox_front",
+    "south": "industriallegacy:block/batbox_side",
+    "east": "industriallegacy:block/batbox_side",
+    "west": "industriallegacy:block/batbox_side",
+    "up": "industriallegacy:block/batbox_side",
+    "down": "industriallegacy:block/batbox_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "industriallegacy:ore_tin_upper",
+    "industriallegacy:ore_tin_small",
+    "industriallegacy:ore_uranium",
+    "industriallegacy:ore_uranium_buried",
+    "industriallegacy:ore_uranium_large"
+  ],
+  "step": "underground_ores"
+}

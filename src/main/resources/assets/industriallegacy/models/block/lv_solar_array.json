@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/lv_solar_array_side",
+    "north": "industriallegacy:block/lv_solar_array_side",
+    "south": "industriallegacy:block/lv_solar_array_side",
+    "east": "industriallegacy:block/lv_solar_array_side",
+    "west": "industriallegacy:block/lv_solar_array_side",
+    "up": "industriallegacy:block/lv_solar_array_top",
+    "down": "industriallegacy:block/lv_solar_array_side"
+  }
+}

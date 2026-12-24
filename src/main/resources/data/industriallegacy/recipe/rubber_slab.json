@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP"
+  ],
+  "key": {
+    "P": "industriallegacy:rubber_planks"
+  },
+  "result": {
+    "id": "industriallegacy:rubber_slab",
+    "count": 6
+  }
+}

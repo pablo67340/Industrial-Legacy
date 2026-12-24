@@ -1,0 +1,13 @@
+itemGroup.industriallegacy=Industrial Legacy
+tile.industriallegacy.tin_ore.name=Tin Ore
+tile.industriallegacy.uranium_ore.name=Uranium Ore
+tile.industriallegacy.tin_block.name=Tin Block
+tile.industriallegacy.bronze_block.name=Bronze Block
+tile.industriallegacy.silver_block.name=Silver Block
+tile.industriallegacy.uranium_block.name=Uranium Block
+item.industriallegacy.refined_iron_ingot.name=Refined Iron
+item.industriallegacy.tin_ingot.name=Tin Ingot
+item.industriallegacy.bronze_ingot.name=Bronze Ingot
+item.industriallegacy.silver_ingot.name=Silver Ingot
+item.industriallegacy.uranium_ingot.name=Refined Uranium
+item.industriallegacy.mixed_metal_ingot.name=Mixed Metal Ingot

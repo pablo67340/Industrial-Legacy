@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TMT",
+    "TCT"
+  ],
+  "key": {
+    "T": "industriallegacy:treetap",
+    "M": "industriallegacy:machine",
+    "C": "industriallegacy:circuit"
+  },
+  "result": {
+    "id": "industriallegacy:extractor",
+    "count": 1
+  }
+}

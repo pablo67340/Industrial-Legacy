@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SXS",
+    "SSS"
+  ],
+  "key": {
+    "S": "industriallegacy:lv_solar_array",
+    "X": "industriallegacy:mv_transformer"
+  },
+  "result": {
+    "id": "industriallegacy:mv_solar_array",
+    "count": 1
+  }
+}

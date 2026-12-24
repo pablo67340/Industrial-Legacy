@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "cCc",
+    "CMC",
+    "cCc"
+  ],
+  "key": {
+    "c": "industriallegacy:double_insulated_gold_cable",
+    "C": "industriallegacy:energy_crystal",
+    "M": "industriallegacy:machine"
+  },
+  "result": {
+    "id": "industriallegacy:mfe",
+    "count": 1
+  }
+}

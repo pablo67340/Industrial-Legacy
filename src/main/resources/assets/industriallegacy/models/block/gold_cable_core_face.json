@@ -1,0 +1,32 @@
+{
+  "textures": {
+    "cable": "industriallegacy:block/gold_cable",
+    "end": "industriallegacy:block/gold_cable_end",
+    "particle": "industriallegacy:block/gold_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        6.5,
+        6.5
+      ],
+      "to": [
+        9.5,
+        9.5,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cable",
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "textures": {
+    "cable": "industriallegacy:block/iron_cable",
+    "end": "industriallegacy:block/iron_cable_end",
+    "particle": "industriallegacy:block/iron_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "to": [
+        11.0,
+        11.0,
+        11.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#end",
+          "uv": [
+            5.0,
+            5.0,
+            11.0,
+            11.0
+          ]
+        }
+      }
+    }
+  ]
+}

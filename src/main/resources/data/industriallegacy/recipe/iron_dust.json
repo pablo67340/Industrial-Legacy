@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:small_iron_dust",
+    "industriallegacy:small_iron_dust"
+  ],
+  "result": {
+    "id": "industriallegacy:iron_dust",
+    "count": 1
+  }
+}

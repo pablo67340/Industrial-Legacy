@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "B",
+    "M",
+    "F"
+  ],
+  "key": {
+    "B": "industriallegacy:re_battery",
+    "M": "industriallegacy:machine",
+    "F": "minecraft:furnace"
+  },
+  "result": {
+    "id": "industriallegacy:generator",
+    "count": 1
+  }
+}

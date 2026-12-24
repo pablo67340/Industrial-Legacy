@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "rubber",
+  "ingredient": "industriallegacy:resin",
+  "result": {
+    "id": "industriallegacy:rubber"
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

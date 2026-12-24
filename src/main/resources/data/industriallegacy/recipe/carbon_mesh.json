@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:carbon_fibre",
+    "industriallegacy:carbon_fibre"
+  ],
+  "result": {
+    "id": "industriallegacy:carbon_mesh",
+    "count": 1
+  }
+}

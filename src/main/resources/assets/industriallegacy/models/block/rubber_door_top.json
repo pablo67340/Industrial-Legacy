@@ -1,0 +1,8 @@
+{
+  "parent": "industriallegacy:block/template_door_top",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "industriallegacy:block/rubber_door_bottom",
+    "top": "industriallegacy:block/rubber_door_top"
+  }
+}

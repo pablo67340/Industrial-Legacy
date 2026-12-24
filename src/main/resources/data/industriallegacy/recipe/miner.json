@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CMC",
+    " P ",
+    " P "
+  ],
+  "key": {
+    "C": "industriallegacy:circuit",
+    "M": "industriallegacy:machine",
+    "P": "industriallegacy:mining_pipe"
+  },
+  "result": {
+    "id": "industriallegacy:miner",
+    "count": 1
+  }
+}

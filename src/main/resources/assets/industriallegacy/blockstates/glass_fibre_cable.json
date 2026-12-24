@@ -1,0 +1,889 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "north": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_face"
+      }
+    },
+    {
+      "when": {
+        "north": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_face"
+      }
+    },
+    {
+      "when": {
+        "north": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_core_face"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_side"
+      }
+    },
+    {
+      "when": {
+        "north": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_side"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_side"
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_face",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_face",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_core_face",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_side",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_face",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_face",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_core_face",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_side",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_face",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_face",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_core_face",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_side",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_face",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_face",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_core_face",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_side",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_side",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_side",
+        "x": 270
+      }
+    },
+    {
+      "when": {
+        "down": "false",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_face",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "false",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_face",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_core_face",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "active": "false"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_fibre_side",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "true",
+        "active": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_charged_side",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "down": "true"
+      },
+      "apply": {
+        "model": "industriallegacy:block/glass_fibre_cable_side",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "west": "true",
+        "east": "true",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_x_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_x_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_x_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_x_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_x_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_x_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "down": "true",
+        "up": "true",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_y_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_y_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_y_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_y_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_y_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_y_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "south": "true",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_z_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_z_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_z_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_z_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_z_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_through_z_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "true",
+        "east": "false",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_west_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_west_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_west_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_west_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_west_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_west_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "west": "false",
+            "down": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "west": "false",
+            "down": "false",
+            "south": "false",
+            "active": "true"
+          },
+          {
+            "west": "false",
+            "up": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "west": "false",
+            "up": "false",
+            "south": "false",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_west_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_west_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_west_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_west_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_west_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_west_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "true",
+        "west": "false",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_east_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_east_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_east_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_east_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_east_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_east_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "east": "false",
+            "down": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "east": "false",
+            "down": "false",
+            "south": "false",
+            "active": "true"
+          },
+          {
+            "east": "false",
+            "up": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "east": "false",
+            "up": "false",
+            "south": "false",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_east_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_east_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_east_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_east_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_east_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_east_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "down": "true",
+        "up": "false",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_down_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_down_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_down_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_down_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_down_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_down_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "down": "false",
+            "west": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "down": "false",
+            "west": "false",
+            "south": "false",
+            "active": "true"
+          },
+          {
+            "down": "false",
+            "east": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "down": "false",
+            "east": "false",
+            "south": "false",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_down_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_down_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_down_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_down_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_down_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_down_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "down": "false",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_up_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_up_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_up_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_up_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_up_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_up_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "up": "false",
+            "west": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "up": "false",
+            "west": "false",
+            "south": "false",
+            "active": "true"
+          },
+          {
+            "up": "false",
+            "east": "false",
+            "north": "false",
+            "active": "true"
+          },
+          {
+            "up": "false",
+            "east": "false",
+            "south": "false",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_up_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_up_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_up_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_up_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_up_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_up_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "south": "false",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_north_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_north_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_north_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_north_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_north_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_north_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "north": "false",
+            "west": "false",
+            "down": "false",
+            "active": "true"
+          },
+          {
+            "north": "false",
+            "west": "false",
+            "up": "false",
+            "active": "true"
+          },
+          {
+            "north": "false",
+            "east": "false",
+            "down": "false",
+            "active": "true"
+          },
+          {
+            "north": "false",
+            "east": "false",
+            "up": "false",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_north_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_north_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_north_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_north_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_north_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_north_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "north": "false",
+        "active": "true"
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_south_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_south_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_south_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_south_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_south_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_arm_south_5"
+        }
+      ]
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "south": "false",
+            "west": "false",
+            "down": "false",
+            "active": "true"
+          },
+          {
+            "south": "false",
+            "west": "false",
+            "up": "false",
+            "active": "true"
+          },
+          {
+            "south": "false",
+            "east": "false",
+            "down": "false",
+            "active": "true"
+          },
+          {
+            "south": "false",
+            "east": "false",
+            "up": "false",
+            "active": "true"
+          }
+        ]
+      },
+      "apply": [
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_south_0"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_south_1"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_south_2"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_south_3"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_south_4"
+        },
+        {
+          "model": "industriallegacy:block/glass_fibre_cable_arcs_cap_south_5"
+        }
+      ]
+    }
+  ]
+}

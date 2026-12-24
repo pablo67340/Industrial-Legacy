@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GGG",
+    "SDS",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "S": "#c:ingots/silver",
+    "D": [
+      "minecraft:diamond",
+      "industriallegacy:industrial_diamond"
+    ]
+  },
+  "result": {
+    "id": "industriallegacy:glass_fibre_cable",
+    "count": 6
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC"
+  ],
+  "key": {
+    "C": "#c:ingots/copper"
+  },
+  "result": {
+    "id": "industriallegacy:copper_cable",
+    "count": 6
+  }
+}

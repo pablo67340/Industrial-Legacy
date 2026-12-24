@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "bronze_ingot",
+  "ingredient": "industriallegacy:bronze_dust",
+  "result": {
+    "id": "industriallegacy:bronze_ingot"
+  },
+  "experience": 0.0,
+  "cookingtime": 200
+}

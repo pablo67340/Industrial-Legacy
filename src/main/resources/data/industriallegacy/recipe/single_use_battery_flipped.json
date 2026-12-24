@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "D",
+    "R"
+  ],
+  "key": {
+    "C": "industriallegacy:insulated_copper_cable",
+    "R": "minecraft:redstone",
+    "D": "#c:dusts/coal"
+  },
+  "result": {
+    "id": "industriallegacy:single_use_battery",
+    "count": 5
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " II",
+    "ICI",
+    "BI "
+  ],
+  "key": {
+    "I": "#c:ingots/refined_iron",
+    "C": "industriallegacy:circuit",
+    "B": "industriallegacy:re_battery"
+  },
+  "result": {
+    "id": "industriallegacy:chainsaw",
+    "count": 1
+  }
+}

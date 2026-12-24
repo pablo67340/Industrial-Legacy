@@ -1,0 +1,338 @@
+{
+  "macerator": [
+    {
+      "in": "#c:ores/iron",
+      "out": [
+        "industriallegacy:iron_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:ores/gold",
+      "out": [
+        "industriallegacy:gold_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:ores/copper",
+      "out": [
+        "industriallegacy:copper_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:ores/tin",
+      "out": [
+        "industriallegacy:tin_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:ores/silver",
+      "out": [
+        "industriallegacy:silver_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:raw_materials/iron",
+      "out": [
+        "industriallegacy:iron_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:raw_materials/gold",
+      "out": [
+        "industriallegacy:gold_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:raw_materials/copper",
+      "out": [
+        "industriallegacy:copper_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:raw_materials/tin",
+      "out": [
+        "industriallegacy:tin_dust",
+        2
+      ]
+    },
+    {
+      "in": "#c:raw_materials/silver",
+      "out": [
+        "industriallegacy:silver_dust",
+        2
+      ]
+    },
+    {
+      "in": "minecraft:coal",
+      "out": [
+        "industriallegacy:coal_dust",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:iron_ingot",
+      "out": [
+        "industriallegacy:iron_dust",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:gold_ingot",
+      "out": [
+        "industriallegacy:gold_dust",
+        1
+      ]
+    },
+    {
+      "in": "#c:ingots/copper",
+      "out": [
+        "industriallegacy:copper_dust",
+        1
+      ]
+    },
+    {
+      "in": "#c:ingots/refined_iron",
+      "out": [
+        "industriallegacy:iron_dust",
+        1
+      ]
+    },
+    {
+      "in": "#c:ingots/tin",
+      "out": [
+        "industriallegacy:tin_dust",
+        1
+      ]
+    },
+    {
+      "in": "#c:ingots/silver",
+      "out": [
+        "industriallegacy:silver_dust",
+        1
+      ]
+    },
+    {
+      "in": "#minecraft:wool",
+      "out": [
+        "minecraft:string",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:gravel",
+      "out": [
+        "minecraft:flint",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:stone",
+      "out": [
+        "minecraft:cobblestone",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:cobblestone",
+      "out": [
+        "minecraft:sand",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:sandstone",
+      "out": [
+        "minecraft:sand",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:ice",
+      "out": [
+        "minecraft:snowball",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:clay",
+      "out": [
+        "industriallegacy:clay_dust",
+        2
+      ]
+    },
+    {
+      "in": "minecraft:glowstone",
+      "out": [
+        "minecraft:glowstone_dust",
+        4
+      ]
+    },
+    {
+      "in": "minecraft:bone",
+      "out": [
+        "minecraft:bone_meal",
+        5
+      ]
+    },
+    {
+      "in": "industriallegacy:plant_ball",
+      "out": [
+        "minecraft:dirt",
+        8
+      ]
+    },
+    {
+      "in": "minecraft:blaze_rod",
+      "out": [
+        "minecraft:blaze_powder",
+        5
+      ]
+    }
+  ],
+  "compressor": [
+    {
+      "in": "#c:ores/uranium",
+      "out": [
+        "industriallegacy:uranium_ingot",
+        1
+      ]
+    },
+    {
+      "in": "#c:raw_materials/uranium",
+      "out": [
+        "industriallegacy:uranium_ingot",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:plant_ball",
+      "out": [
+        "industriallegacy:compressed_plants",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:coal_fuel_dust",
+      "out": [
+        "industriallegacy:compressed_hydrated_coal",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:netherrack",
+      "out": [
+        "minecraft:nether_bricks",
+        1
+      ],
+      "count": 3
+    },
+    {
+      "in": "minecraft:sand",
+      "out": [
+        "minecraft:sandstone",
+        1
+      ]
+    },
+    {
+      "in": "minecraft:snowball",
+      "out": [
+        "minecraft:ice",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:mixed_metal_ingot",
+      "out": [
+        "industriallegacy:alloy",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:carbon_mesh",
+      "out": [
+        "industriallegacy:carbon_plate",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:coal_ball",
+      "out": [
+        "industriallegacy:coal_block",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:coal_chunk",
+      "out": [
+        "minecraft:diamond",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:water_cell",
+      "out": [
+        "minecraft:snowball",
+        1
+      ]
+    }
+  ],
+  "extractor": [
+    {
+      "in": "industriallegacy:rubber_sapling",
+      "out": [
+        "industriallegacy:rubber",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:resin",
+      "out": [
+        "industriallegacy:rubber",
+        3
+      ]
+    },
+    {
+      "in": "#industriallegacy:rubber_logs",
+      "out": [
+        "industriallegacy:rubber",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:water_cell",
+      "out": [
+        "industriallegacy:coolant_cell",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:coolant_cell",
+      "out": [
+        "industriallegacy:hydration_cell",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:bio_cell",
+      "out": [
+        "industriallegacy:biofuel_cell",
+        1
+      ]
+    },
+    {
+      "in": "industriallegacy:coal_cell",
+      "out": [
+        "industriallegacy:coalfuel_cell",
+        1
+      ]
+    }
+  ]
+}

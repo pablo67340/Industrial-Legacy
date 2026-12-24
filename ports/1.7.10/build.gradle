@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '1.4.9'
+}
+
+version = '1.7.10-0.1.0'
+group = 'com.industriallegacy'
+
+base {
+    archivesName = 'industriallegacy'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(8)
+    }
+}
+
+// Minecraft-free code shared with every other version.
+sourceSets.main.java.srcDir '../../common/src/main/java'
+
+minecraft {
+    mcVersion = '1.7.10'
+    mcpMappingChannel = 'stable'
+    mcpMappingVersion = '12'
+    username = 'Developer'
+}
+
+jar {
+    from('../../LICENSE') { rename { 'LICENSE_industriallegacy' } }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

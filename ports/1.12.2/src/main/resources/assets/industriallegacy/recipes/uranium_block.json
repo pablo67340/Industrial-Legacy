@@ -1,0 +1,17 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "type": "forge:ore_dict",
+      "ore": "ingotUranium"
+    }
+  },
+  "result": {
+    "item": "industriallegacy:uranium_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SAS",
+    "SSS"
+  ],
+  "key": {
+    "S": "minecraft:stone",
+    "A": "industriallegacy:alloy"
+  },
+  "result": {
+    "id": "industriallegacy:reinforced_stone",
+    "count": 8
+  }
+}

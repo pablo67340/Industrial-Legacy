@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/macerator_side",
+    "north": "industriallegacy:block/macerator_front_active",
+    "south": "industriallegacy:block/macerator_side",
+    "east": "industriallegacy:block/macerator_side",
+    "west": "industriallegacy:block/macerator_side",
+    "up": "industriallegacy:block/macerator_top",
+    "down": "industriallegacy:block/macerator_top"
+  }
+}

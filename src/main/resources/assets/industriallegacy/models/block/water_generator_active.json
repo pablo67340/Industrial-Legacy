@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/water_generator_side_active",
+    "north": "industriallegacy:block/water_generator_side_active",
+    "south": "industriallegacy:block/water_generator_side_active",
+    "east": "industriallegacy:block/water_generator_side_active",
+    "west": "industriallegacy:block/water_generator_side_active",
+    "up": "industriallegacy:block/water_generator_top",
+    "down": "industriallegacy:block/water_generator_top"
+  }
+}

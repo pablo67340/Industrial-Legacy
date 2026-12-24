@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:empty_cell",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "industriallegacy:water_cell",
+    "count": 1
+  }
+}

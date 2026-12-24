@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "www",
+    "WBW",
+    "wEw"
+  ],
+  "key": {
+    "w": "#minecraft:planks",
+    "W": "industriallegacy:insulated_copper_cable",
+    "B": "industriallegacy:re_battery",
+    "E": "industriallegacy:circuit"
+  },
+  "result": {
+    "id": "industriallegacy:energy_storage_upgrade",
+    "count": 1
+  }
+}

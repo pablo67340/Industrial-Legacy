@@ -1,0 +1,36 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "glass": "industriallegacy:block/glass_fibre_cable",
+    "fibre": "industriallegacy:block/glass_fibre_cable_fibre",
+    "lit": "industriallegacy:block/glass_fibre_cable_fibre_lit",
+    "arcs": "industriallegacy:block/glass_fibre_cable_arcs",
+    "arcs_v": "industriallegacy:block/glass_fibre_cable_arcs_v",
+    "particle": "industriallegacy:block/glass_fibre_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        7.5,
+        7.5
+      ],
+      "to": [
+        8.5,
+        8.5,
+        8.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#fibre",
+          "uv": [
+            7.5,
+            7.5,
+            8.5,
+            8.5
+          ]
+        }
+      }
+    }
+  ]
+}

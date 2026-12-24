@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "cCc",
+    "cMc",
+    "PTP"
+  ],
+  "key": {
+    "c": "industriallegacy:empty_cell",
+    "C": "industriallegacy:circuit",
+    "M": "industriallegacy:machine",
+    "P": "industriallegacy:mining_pipe",
+    "T": "industriallegacy:treetap"
+  },
+  "result": {
+    "id": "industriallegacy:pump",
+    "count": 1
+  }
+}

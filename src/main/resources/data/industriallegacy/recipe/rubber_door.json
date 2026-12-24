@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PP",
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": "industriallegacy:rubber_planks"
+  },
+  "result": {
+    "id": "industriallegacy:rubber_door",
+    "count": 3
+  }
+}

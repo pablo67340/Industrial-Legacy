@@ -1,0 +1,78 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "cable": "industriallegacy:block/double_insulated_iron_cable",
+    "end": "industriallegacy:block/double_insulated_iron_cable_end",
+    "particle": "industriallegacy:block/double_insulated_iron_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        3.0,
+        3.0
+      ],
+      "to": [
+        16,
+        13.0,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            3.0,
+            16,
+            13.0
+          ]
+        },
+        "south": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            3.0,
+            16,
+            13.0
+          ]
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            3.0,
+            16,
+            13.0
+          ]
+        },
+        "down": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            3.0,
+            16,
+            13.0
+          ]
+        },
+        "east": {
+          "texture": "#end",
+          "uv": [
+            3.0,
+            3.0,
+            13.0,
+            13.0
+          ]
+        },
+        "west": {
+          "texture": "#end",
+          "uv": [
+            3.0,
+            3.0,
+            13.0,
+            13.0
+          ]
+        }
+      }
+    }
+  ]
+}

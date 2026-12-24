@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PCP",
+    "ccc",
+    "PCP"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "C": "industriallegacy:insulated_copper_cable",
+    "c": "#c:ingots/copper"
+  },
+  "result": {
+    "id": "industriallegacy:lv_transformer",
+    "count": 1
+  }
+}

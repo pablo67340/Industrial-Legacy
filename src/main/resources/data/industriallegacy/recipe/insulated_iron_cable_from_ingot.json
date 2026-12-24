@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "RIR",
+    " R "
+  ],
+  "key": {
+    "I": "#c:ingots/refined_iron",
+    "R": "industriallegacy:rubber"
+  },
+  "result": {
+    "id": "industriallegacy:insulated_iron_cable",
+    "count": 4
+  }
+}

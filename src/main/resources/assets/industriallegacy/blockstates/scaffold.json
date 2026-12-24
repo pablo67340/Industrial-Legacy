@@ -1,0 +1,43 @@
+{
+  "variants": {
+    "strength=0": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=1": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=2": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=3": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=4": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=5": {
+      "model": "industriallegacy:block/scaffold_reinforced"
+    },
+    "strength=6": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=7": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=8": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=9": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=10": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=11": {
+      "model": "industriallegacy:block/scaffold"
+    },
+    "strength=12": {
+      "model": "industriallegacy:block/scaffold"
+    }
+  }
+}

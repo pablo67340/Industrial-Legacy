@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "active=false,facing=down,full=false": {
+      "model": "industriallegacy:block/luminator_down_small"
+    },
+    "active=true,facing=down,full=false": {
+      "model": "industriallegacy:block/luminator_down_small_on"
+    },
+    "active=false,facing=down,full=true": {
+      "model": "industriallegacy:block/luminator_down_full"
+    },
+    "active=true,facing=down,full=true": {
+      "model": "industriallegacy:block/luminator_down_full_on"
+    },
+    "active=false,facing=up,full=false": {
+      "model": "industriallegacy:block/luminator_up_small"
+    },
+    "active=true,facing=up,full=false": {
+      "model": "industriallegacy:block/luminator_up_small_on"
+    },
+    "active=false,facing=up,full=true": {
+      "model": "industriallegacy:block/luminator_up_full"
+    },
+    "active=true,facing=up,full=true": {
+      "model": "industriallegacy:block/luminator_up_full_on"
+    },
+    "active=false,facing=north,full=false": {
+      "model": "industriallegacy:block/luminator_north_small"
+    },
+    "active=true,facing=north,full=false": {
+      "model": "industriallegacy:block/luminator_north_small_on"
+    },
+    "active=false,facing=north,full=true": {
+      "model": "industriallegacy:block/luminator_north_full"
+    },
+    "active=true,facing=north,full=true": {
+      "model": "industriallegacy:block/luminator_north_full_on"
+    },
+    "active=false,facing=south,full=false": {
+      "model": "industriallegacy:block/luminator_south_small"
+    },
+    "active=true,facing=south,full=false": {
+      "model": "industriallegacy:block/luminator_south_small_on"
+    },
+    "active=false,facing=south,full=true": {
+      "model": "industriallegacy:block/luminator_south_full"
+    },
+    "active=true,facing=south,full=true": {
+      "model": "industriallegacy:block/luminator_south_full_on"
+    },
+    "active=false,facing=west,full=false": {
+      "model": "industriallegacy:block/luminator_west_small"
+    },
+    "active=true,facing=west,full=false": {
+      "model": "industriallegacy:block/luminator_west_small_on"
+    },
+    "active=false,facing=west,full=true": {
+      "model": "industriallegacy:block/luminator_west_full"
+    },
+    "active=true,facing=west,full=true": {
+      "model": "industriallegacy:block/luminator_west_full_on"
+    },
+    "active=false,facing=east,full=false": {
+      "model": "industriallegacy:block/luminator_east_small"
+    },
+    "active=true,facing=east,full=false": {
+      "model": "industriallegacy:block/luminator_east_small_on"
+    },
+    "active=false,facing=east,full=true": {
+      "model": "industriallegacy:block/luminator_east_full"
+    },
+    "active=true,facing=east,full=true": {
+      "model": "industriallegacy:block/luminator_east_full_on"
+    }
+  }
+}

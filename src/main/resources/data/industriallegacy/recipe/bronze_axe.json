@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BB",
+    "SB",
+    "S "
+  ],
+  "key": {
+    "B": "#c:ingots/bronze",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "industriallegacy:bronze_axe",
+    "count": 1
+  }
+}

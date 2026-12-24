@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "DMD",
+    "IDI"
+  ],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "D": "minecraft:dirt",
+    "M": "industriallegacy:compressor",
+    "I": "#c:ingots/refined_iron"
+  },
+  "result": {
+    "id": "industriallegacy:recycler",
+    "count": 1
+  }
+}

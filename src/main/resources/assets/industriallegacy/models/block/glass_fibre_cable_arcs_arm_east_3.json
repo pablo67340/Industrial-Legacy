@@ -1,0 +1,123 @@
+{
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "glass": "industriallegacy:block/glass_fibre_cable",
+    "fibre": "industriallegacy:block/glass_fibre_cable_fibre",
+    "lit": "industriallegacy:block/glass_fibre_cable_fibre_lit",
+    "arcs": "industriallegacy:block/glass_fibre_cable_arcs",
+    "arcs_v": "industriallegacy:block/glass_fibre_cable_arcs_v",
+    "particle": "industriallegacy:block/glass_fibre_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        9.25,
+        6.75,
+        6.75
+      ],
+      "to": [
+        10.0,
+        9.25,
+        9.25
+      ],
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      },
+      "faces": {
+        "north": {
+          "texture": "#arcs",
+          "uv": [
+            10.0,
+            8.0,
+            9.25,
+            10.5
+          ]
+        },
+        "south": {
+          "texture": "#arcs",
+          "uv": [
+            9.25,
+            13.0,
+            10.0,
+            15.5
+          ]
+        },
+        "up": {
+          "texture": "#arcs",
+          "uv": [
+            9.25,
+            3.0,
+            10.0,
+            5.5
+          ]
+        },
+        "down": {
+          "texture": "#arcs",
+          "uv": [
+            9.25,
+            5.5,
+            10.0,
+            8.0
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        10.0,
+        6.75,
+        6.75
+      ],
+      "to": [
+        16,
+        9.25,
+        9.25
+      ],
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15
+      },
+      "faces": {
+        "north": {
+          "texture": "#arcs",
+          "uv": [
+            16,
+            8.0,
+            10.0,
+            10.5
+          ]
+        },
+        "south": {
+          "texture": "#arcs",
+          "uv": [
+            10.0,
+            13.0,
+            16,
+            15.5
+          ]
+        },
+        "up": {
+          "texture": "#arcs",
+          "uv": [
+            10.0,
+            3.0,
+            16,
+            5.5
+          ]
+        },
+        "down": {
+          "texture": "#arcs",
+          "uv": [
+            10.0,
+            5.5,
+            16,
+            8.0
+          ]
+        }
+      }
+    }
+  ]
+}

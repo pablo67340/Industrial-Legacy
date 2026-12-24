@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "RGR",
+    " R "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "R": "industriallegacy:rubber"
+  },
+  "result": {
+    "id": "industriallegacy:insulated_gold_cable",
+    "count": 4
+  }
+}

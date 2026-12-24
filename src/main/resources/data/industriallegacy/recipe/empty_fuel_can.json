@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " TT",
+    "T T",
+    "TTT"
+  ],
+  "key": {
+    "T": "#c:ingots/tin"
+  },
+  "result": {
+    "id": "industriallegacy:empty_fuel_can",
+    "count": 1
+  }
+}

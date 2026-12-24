@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "industriallegacy:uranium_block"
+    },
+    "inventory": {
+      "model": "industriallegacy:uranium_block"
+    }
+  }
+}

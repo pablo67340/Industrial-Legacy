@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "industriallegacy:iron_cable",
+    "industriallegacy:rubber"
+  ],
+  "result": {
+    "id": "industriallegacy:insulated_iron_cable",
+    "count": 1
+  }
+}

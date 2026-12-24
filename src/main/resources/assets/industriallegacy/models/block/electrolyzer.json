@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/electrolyzer_side",
+    "north": "industriallegacy:block/electrolyzer_front",
+    "south": "industriallegacy:block/electrolyzer_side",
+    "east": "industriallegacy:block/electrolyzer_side",
+    "west": "industriallegacy:block/electrolyzer_side",
+    "up": "industriallegacy:block/electrolyzer_top",
+    "down": "industriallegacy:block/electrolyzer_top"
+  }
+}

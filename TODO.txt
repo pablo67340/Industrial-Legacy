@@ -1,0 +1,342 @@
+Industrial Legacy TODO
+
+Every feature of IndustrialCraft 2 1.97, the version in Tekkit Classic, that needs an equivalent here.
+Names on the left are our registry names, which follow IC2: Nostalgia where it has the item so that
+ic2:<name> worlds migrate by alias. Display names may change (BatBox -> BatCell, MFSU -> MFS Unit).
+Art is always original. Rebuild with: python scripts/gen_todo.py
+
+[x] done   [ ] to do
+
+==============================================================================
+SYSTEMS
+==============================================================================
+[x] EU energy net: LV 32 / MV 128 / HV 512 / EV 2048 packets, Classic cable loss, overvoltage explosions
+[x] Cables: copper, tin, gold, HV (iron), glass fibre, Classic insulation levels and capacities
+[x] Insulation cutter: right-click adds insulation with rubber, left-click strips it
+[x] Detector and splitter cables
+[x] Cable shocks on uninsulated cables
+[x] Energy storage: BatCell (batbox), MFE, MFS Unit (mfsu), Classic redstone modes
+[x] Transformers LV/MV/HV with redstone step-up toggle
+[x] Item charging and discharging slots, tool charge bars
+[x] Machine discharge slot: redstone and single-use batteries, Classic overfill rules
+[x] Upgrades: overclocker, transformer, energy storage with Classic caps and formulas
+[x] Overclocker recipe from coolant cells
+[x] Wrench rotation and dismantling (config wrenchLogging)
+[ ] Wrench loss chance when dismantling, as in Classic
+[x] Rubber trees: worldgen, resin holes, treetap, rubber wood set
+[ ] Rubber trees: electric treetap, rubberTreeBlacklist
+[x] Iron furnace, electric furnace, macerator, compressor, extractor with Classic speeds and recipes
+[x] Recycler, scrap and the Classic scrap box table
+[ ] Tool box storage GUI (ingredient only for now)
+[x] Generators: generator, geothermal, water mill, solar panel, wind mill with Classic output
+[ ] Nuclear reactor: chambers, uranium cells, coolant cells, heat dispersers, plating, explosions
+[x] Cells: empty (fills from water and lava sources), water, lava, coolant, electrolyzed water
+[x] Cells: hydration, H. coal, bio, coalfuel, biofuel
+[x] Canning machine: tin cans (food), fuel cans (coalfuel, biofuel, redstone, glowstone, gunpowder boosts)
+[x] Fuel chain: plantball, compressed plants, hydrated coal dust, H. coal
+[ ] Jetpack refuelling and construction foam packs in the canning machine
+[x] Mining pipe (block and recipe)
+[x] Miner (pipe, scanner layer scans, pump hand-off, withdraw) with OD and OV scanners
+[x] Mining laser (7 modes; Mode Switch + right-click cycles them)
+[x] Pump (buckets, cells, chests, feeds geothermal generators) and electrolyzer
+[x] Magnetizer, induction furnace, iron fence poles
+[ ] UU-matter: mass fabricator with scrap amplifier, UU-matter recipes
+[ ] Terraformer and TFBP blueprints
+[ ] Teleporter and frequency transmitter
+[ ] Tesla coil, nuke, industrial TNT and dynamite (protection config)
+[ ] Trade-O-Mat and personal safe (owner protection)
+[x] Reinforced stone, glass and door, scaffolds, rubber sheet, luminator
+[ ] Construction foam and the CF sprayer
+[ ] Painters and painted foam walls
+[ ] Armor: bronze, composite, nano, quantum, rubber boots, jetpacks, batpack, lappack, CF pack, solar helmet, static boots
+[x] Electric tools: mining and diamond drills, chainsaw (shears, 10 damage), electric hoe, treetap and wrench, EU-Reader
+[x] Bronze tools (350 uses, speed 5) and bronze armor (iron stats)
+[ ] Nano saber
+[ ] Crops: crop sticks, cross breeding, stats, weeds, Cropnalyzer, Crop-Matron, Weed-EX, fertilizer, coffee and hops
+[ ] Config-gated crafting: buckets and rails from tin and bronze, glowstone dust, gunpowder, coins, ITNT, nukes
+[ ] JEI or REI recipe categories for every machine
+[ ] Tekkit Classic addons to consider: Advanced Machines, Charging Bench, Compact Solars, Nuclear Control
+
+==============================================================================
+CONFIG (industriallegacy-common.toml mirrors IC2 1.97's keys)
+==============================================================================
+[x] File and sections laid out like IC2.cfg
+[x] worldgen: tinOre, uraniumOre, oreDensityFactor, rubberTree, treeDensityFactor
+[x] misc: enableEnetExplosions, enableEnetCableMeltdown, roundEnetLoss, allowBurningScrap
+[x] balance: recyclerBlacklist, recyclerWhitelist, energyRetainedInStorageBlockDrops, ignoreWrenchRequirement
+[ ] keys marked planned in the file: wire each one as its feature lands
+
+==============================================================================
+RESOURCES (46)
+==============================================================================
+[x] tin_ore                            Tin Ore
+[x] uranium_ore                        Uranium Ore
+[x] raw_uranium                        Uranium Ore (item)
+[x] minecraft:copper_ore               Copper Ore
+[x] minecraft:copper_block             Copper Block
+[x] tin_block                          Tin Block
+[x] bronze_block                       Bronze Block
+[x] uranium_block                      Uranium Block
+[x] refined_iron_ingot                 Refined Iron
+[x] minecraft:copper_ingot             Copper
+[x] tin_ingot                          Tin
+[x] bronze_ingot                       Bronze
+[x] mixed_metal_ingot                  Mixed Metal Ingot
+[x] uranium_ingot                      Refined Uranium
+[x] coal_dust                          Coal Dust
+[x] iron_dust                          Iron Dust
+[x] small_iron_dust                    Small Pile of Iron Dust
+[x] gold_dust                          Gold Dust
+[x] copper_dust                        Copper Dust
+[x] tin_dust                           Tin Dust
+[x] bronze_dust                        Bronze Dust
+[x] silver_dust                        Silver Dust
+[x] clay_dust                          Clay Dust
+[x] resin                              Sticky Resin
+[x] rubber                             Rubber
+[x] circuit                            Electronic Circuit
+[x] advanced_circuit                   Advanced Circuit
+[x] alloy                              Advanced Alloy
+[x] carbon_fibre                       Raw Carbon Fibre
+[x] carbon_mesh                        Raw Carbon Mesh
+[x] carbon_plate                       Carbon Plate
+[x] coal_ball                          Coal Ball
+[x] coal_block                         Compressed Coal Ball
+[x] coal_chunk                         Coal Chunk
+[x] industrial_diamond                 Industrial Diamond
+[ ] iridium_ore                        Iridium Ore
+[ ] iridium                            Iridium Plate
+[x] scrap                              Scrap
+[x] scrap_box                          Scrap Box
+[ ] uu_matter                          UU-Matter
+[ ] coin                               Industrial Credit
+[x] plant_ball                         Plantball
+[x] compressed_plants                  Compressed Plants
+[x] coal_fuel_dust                     Hydrated Coal Dust
+[x] compressed_hydrated_coal           H. Coal
+[ ] grin_powder                        Grin Powder
+
+==============================================================================
+RUBBER TREES (3)
+==============================================================================
+[x] rubber_log                         Rubber Wood
+[x] rubber_sapling                     Rubber Tree Sapling
+[x] rubber_leaves                      Rubber Tree Leaves
+
+==============================================================================
+MACHINES (22)
+==============================================================================
+[x] machine                            Machine Block
+[x] advanced_machine                   Advanced Machine Block
+[x] iron_furnace                       Iron Furnace
+[x] electric_furnace                   Electric Furnace
+[x] macerator                          Macerator
+[x] extractor                          Extractor
+[x] compressor                         Compressor
+[x] recycler                           Recycler
+[x] canner                             Canning Machine
+[x] miner                              Miner
+[x] mining_pipe                        Mining Pipe
+[x] pump                               Pump
+[x] magnetizer                         Magnetizer
+[x] electrolyzer                       Electrolyzer
+[x] induction_furnace                  Induction Furnace
+[ ] matter_generator                   Mass Fabricator
+[ ] terraformer                        Terraformer
+[ ] teleporter                         Teleporter
+[ ] tesla_coil                         Tesla Coil
+[ ] cropmatron                         Crop-Matron
+[ ] personal_chest                     Personal Safe
+[ ] trade_o_mat                        Trade-O-Mat
+
+==============================================================================
+UPGRADES (3)
+==============================================================================
+[x] overclocker_upgrade                Overclocker Upgrade
+[x] transformer_upgrade                Transformer Upgrade
+[x] energy_storage_upgrade             Energy Storage Upgrade
+
+==============================================================================
+GENERATORS (7)
+==============================================================================
+[x] generator                          Generator
+[x] geo_generator                      Geothermal Generator
+[x] water_generator                    Water Mill
+[x] solar_generator                    Solar Panel
+[x] wind_generator                     Wind Mill
+[ ] nuclear_reactor                    Nuclear Reactor
+[ ] reactor_chamber                    Reactor Chamber
+
+==============================================================================
+ENERGY STORAGE (10)
+==============================================================================
+[x] batbox                             BatBox (BatCell here)
+[x] mfe                                MFE
+[x] mfsu                               MFSU (MFS Unit here)
+[x] lv_transformer                     LV-Transformer
+[x] mv_transformer                     MV-Transformer
+[x] hv_transformer                     HV-Transformer
+[x] single_use_battery                 Single-Use Battery
+[x] re_battery                         RE-Battery
+[x] energy_crystal                     Energy Crystal
+[x] lapotron_crystal                   Lapotron Crystal
+
+==============================================================================
+CABLES (13)
+==============================================================================
+[x] copper_cable                       Uninsulated Copper Cable
+[x] insulated_copper_cable             Copper Cable
+[x] gold_cable                         Gold Cable
+[x] insulated_gold_cable               Insulated Gold Cable
+[x] double_insulated_gold_cable        2xIns. Gold Cable
+[x] iron_cable                         HV Cable
+[x] insulated_iron_cable               Insulated HV Cable
+[x] double_insulated_iron_cable        2xIns. HV Cable
+[x] triple_insulated_iron_cable        4xIns. HV Cable
+[x] glass_fibre_cable                  Glass Fibre Cable
+[x] tin_cable                          Ultra-Low-Current Cable
+[x] detector_cable                     EU-Detector Cable
+[x] splitter_cable                     EU-Splitter Cable
+
+==============================================================================
+NUCLEAR (7)
+==============================================================================
+[ ] uranium_fuel_rod                   Uranium Cell
+[x] coolant_cell                       Coolant Cell
+[ ] reactor_plating                    Integrated Reactor Plating
+[ ] heat_vent                          Integrated Heat Disperser
+[ ] depleted_isotope_fuel_rod          Depleted Isotope Cell
+[ ] re_enriched_uranium                Re-Enriched Uranium Cell
+[ ] near_depleted_uranium              Near-depleted Uranium Cell
+
+==============================================================================
+CELLS (12)
+==============================================================================
+[x] empty_cell                         Empty Cell
+[x] water_cell                         Water Cell
+[x] lava_cell                          Lava Cell
+[x] electrolyzed_water_cell            Electrolyzed Water Cell
+[x] hydration_cell                     Hydration Cell
+[x] bio_cell                           Bio Cell
+[x] biofuel_cell                       Biofuel Cell
+[x] coal_cell                          H. Coal Cell
+[x] coalfuel_cell                      Coalfuel Cell
+[x] empty_fuel_can                     (Empty) Fuel Can
+[x] filled_fuel_can                    Filled Fuel Can
+[ ] weed_ex_cell                       Weed-EX
+
+==============================================================================
+BUILDING (11)
+==============================================================================
+[x] reinforced_stone                   Reinforced Stone
+[x] reinforced_glass                   Reinforced Glass
+[x] reinforced_door                    Reinforced Door
+[x] iron_fence                         Iron Fence
+[x] scaffold                           Scaffold
+[x] iron_scaffold                      Iron Scaffold
+[x] luminator                          Luminator
+[ ] foam                               Construction Foam
+[ ] pellet                             CF Pellet
+[ ] foam_sprayer                       CF Sprayer
+[x] rubber_sheet                       Rubber Sheet
+
+==============================================================================
+EXPLOSIVES (5)
+==============================================================================
+[ ] itnt                               Industrial TNT
+[ ] nuke                               Nuke
+[ ] dynamite                           Dynamite
+[ ] sticky_dynamite                    Sticky Dynamite
+[ ] dynamite_remote                    Dynamite-O-Mote
+
+==============================================================================
+TOOLS (22)
+==============================================================================
+[x] treetap                            Treetap
+[x] electric_treetap                   Electric Treetap
+[x] wrench                             Wrench
+[x] electric_wrench                    Electric Wrench
+[x] cutter                             Insulation Cutter
+[x] tool_box                           Tool Box
+[ ] painter                            Painter
+[x] meter                              EU-Reader
+[x] scanner                            OD Scanner
+[x] advanced_scanner                   OV Scanner
+[x] drill                              Mining Drill
+[x] diamond_drill                      Diamond Drill
+[x] chainsaw                           Chainsaw
+[x] electric_hoe                       Electric Hoe
+[x] mining_laser                       Mining Laser
+[ ] nano_saber                         Nano Saber
+[ ] frequency_transmitter              Frequency Transmitter
+[x] bronze_pickaxe                     Bronze Pickaxe
+[x] bronze_axe                         Bronze Axe
+[x] bronze_sword                       Bronze Sword
+[x] bronze_shovel                      Bronze Shovel
+[x] bronze_hoe                         Bronze Hoe
+
+==============================================================================
+ARMOR (21)
+==============================================================================
+[x] bronze_helmet                      Bronze Helmet
+[x] bronze_chestplate                  Bronze Chestplate
+[x] bronze_leggings                    Bronze Legs
+[x] bronze_boots                       Bronze Boots
+[ ] rubber_boots                       Rubber Boots
+[ ] alloy_chestplate                   Composite Vest
+[ ] nano_helmet                        NanoSuit Helmet
+[ ] nano_chestplate                    NanoSuit Bodyarmor
+[ ] nano_leggings                      NanoSuit Leggings
+[ ] nano_boots                         NanoSuit Boots
+[ ] quantum_helmet                     QuantumSuit Helmet
+[ ] quantum_chestplate                 QuantumSuit Bodyarmor
+[ ] quantum_leggings                   QuantumSuit Leggings
+[ ] quantum_boots                      QuantumSuit Boots
+[ ] jetpack                            Jetpack
+[ ] jetpack_electric                   Electric Jetpack
+[ ] batpack                            BatPack
+[ ] lappack                            Lappack
+[ ] cf_pack                            CF Backpack
+[ ] solar_helmet                       Solar Helmet
+[ ] static_boots                       Static Boots
+
+==============================================================================
+TERRAFORMER (7)
+==============================================================================
+[ ] blank_tfbp                         TFBP - Empty
+[ ] cultivation_tfbp                   TFBP - Cultivation
+[ ] irrigation_tfbp                    TFBP - Irrigation
+[ ] desertification_tfbp               TFBP - Desertification
+[ ] chilling_tfbp                      TFBP - Chilling
+[ ] flatification_tfbp                 TFBP - Flatification
+[ ] mushroom_tfbp                      TFBP - Mushroom
+
+==============================================================================
+CROPS (7)
+==============================================================================
+[ ] crop_stick                         Crop
+[ ] crop_seed_bag                      Unknown Seeds
+[ ] crop_analyzer                      Cropnalyzer
+[ ] fertilizer                         Fertilizer
+[ ] terra_wart_crop                    Terra Wart
+[ ] coffee_crop                        Coffee Beans
+[ ] hops_crop                          Hops
+
+==============================================================================
+FOOD (7)
+==============================================================================
+[ ] coffee_powder                      Coffee Powder
+[ ] empty_mug                          Stone Mug
+[ ] cold_coffee_mug                    Cold Coffee
+[ ] dark_coffee_mug                    Dark Coffee
+[ ] coffee_mug                         Coffee
+[x] tin_can                            Tin Can
+[x] filled_tin_can                     (Filled) Tin Can
+
+==============================================================================
+COMPACT SOLARS (ADDON) (3)
+==============================================================================
+[x] lv_solar_array                     Low Voltage Solar Array
+[x] mv_solar_array                     Medium Voltage Solar Array
+[x] hv_solar_array                     High Voltage Solar Array
+

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "P P",
+    "PPP"
+  ],
+  "key": {
+    "P": [
+      "minecraft:wheat",
+      "minecraft:sugar_cane",
+      "minecraft:wheat_seeds"
+    ]
+  },
+  "result": {
+    "id": "industriallegacy:plant_ball",
+    "count": 1
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "cable": "industriallegacy:block/gold_cable",
+    "end": "industriallegacy:block/gold_cable_end",
+    "particle": "industriallegacy:block/gold_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        6.5,
+        6.5,
+        0
+      ],
+      "to": [
+        9.5,
+        9.5,
+        6.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#end",
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ]
+        },
+        "east": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            6.5,
+            6.5,
+            9.5
+          ]
+        },
+        "west": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            6.5,
+            6.5,
+            9.5
+          ]
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            6.5
+          ]
+        },
+        "down": {
+          "texture": "#cable",
+          "uv": [
+            6.5,
+            0,
+            9.5,
+            6.5
+          ]
+        }
+      }
+    }
+  ]
+}

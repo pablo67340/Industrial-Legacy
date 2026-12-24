@@ -1,0 +1,132 @@
+mod.id = "industriallegacy"
+mod.name = "Industrial Legacy"
+mod.group = "com.industriallegacy"
+mod.version = "0.1.0"
+mod.authors = "Bryce"
+mod.license = "GPL-3.0-only"
+mod.description = "Classic industrial tech for {loader}: EU power, machines, ores and alloys, rebuilt from scratch.\nLoads worlds made with IC2: Nostalgia without losing their blocks."
+
+loomx.loom_version = "1.19-SNAPSHOT"
+
+# pack.format is the resource pack format and pack.data_format the data pack format.
+# From 1.21.9 on, pack.mcmeta takes a single format with a minor version instead.
+
+["1.19.2"]
+pack.format = "9"
+pack.data_format = "10"
+
+[forge."1.19.2"]
+mod.mc_compat = "[1.19.1,1.19.3)"
+deps.forge = "43.5.2"
+deps.forge_range = "[42,)"
+
+["1.20.1"]
+pack.format = "15"
+pack.data_format = "15"
+
+[fabric."1.20.1"]
+mod.mc_compat = ">=1.20 <1.20.2"
+deps.fabric_loader = "0.16.14"
+deps.fabric_api = "0.92.6+1.20.1"
+
+[forge."1.20.1"]
+mod.mc_compat = "[1.20,1.20.2)"
+deps.forge = "47.4.22"
+deps.forge_range = "[46,)"
+
+["1.20.6"]
+pack.format = "32"
+pack.data_format = "41"
+
+[fabric."1.20.6"]
+mod.mc_compat = ">=1.20.5 <1.21"
+deps.fabric_loader = "0.16.14"
+deps.fabric_api = "0.100.8+1.20.6"
+
+[forge."1.20.6"]
+mod.mc_compat = "[1.20.5,1.21)"
+deps.forge = "50.2.10"
+deps.forge_range = "[50,)"
+
+[neoforge."1.20.6"]
+mod.mc_compat = "[1.20.5,1.21)"
+deps.neoforge = "20.6.139"
+deps.neoforge_range = "[20.6,)"
+deps.fml_range = "[3,)"
+
+["1.21.1"]
+pack.format = "34"
+pack.data_format = "48"
+
+[fabric."1.21.1"]
+mod.mc_compat = ">=1.21 <1.21.2"
+deps.fabric_loader = "0.16.14"
+deps.fabric_api = "0.116.15+1.21.1"
+
+[forge."1.21.1"]
+mod.mc_compat = "[1.21,1.21.2)"
+deps.forge = "52.1.16"
+deps.forge_range = "[51,)"
+
+[neoforge."1.21.1"]
+mod.mc_compat = "[1.21,1.21.2)"
+deps.neoforge = "21.1.200"
+deps.neoforge_range = "[21.0,)"
+deps.fml_range = "[4,)"
+
+["1.21.11"]
+pack.format = "94"
+
+[fabric."1.21.11"]
+mod.mc_compat = "~1.21.11"
+deps.fabric_loader = "0.17.3"
+deps.fabric_api = "0.141.6+1.21.11"
+
+[forge."1.21.11"]
+mod.mc_compat = "[1.21.11,1.22)"
+deps.forge = "61.2.0"
+deps.forge_range = "[61,)"
+
+[neoforge."1.21.11"]
+mod.mc_compat = "[1.21.11,1.22)"
+deps.neoforge = "21.11.45"
+deps.neoforge_range = "[21.11,)"
+deps.fml_range = "[4,)"
+
+["26.1.2"]
+pack.format = "101"
+
+[fabric."26.1.2"]
+mod.mc_compat = ">=26.1 <26.2"
+deps.fabric_loader = "0.19.3"
+deps.fabric_api = "0.155.2+26.1.2"
+
+[forge."26.1.2"]
+mod.mc_compat = "[26.1,26.2)"
+deps.forge = "64.1.0"
+deps.forge_range = "[62,)"
+
+[neoforge."26.1.2"]
+mod.mc_compat = "[26.1,26.2)"
+deps.neoforge = "26.1.2.97"
+deps.neoforge_range = "[26.1,)"
+deps.fml_range = "[4,)"
+
+["26.2"]
+pack.format = "107"
+
+[fabric."26.2"]
+mod.mc_compat = "~26.2"
+deps.fabric_loader = "0.19.3"
+deps.fabric_api = "0.158.0+26.2"
+
+[forge."26.2"]
+mod.mc_compat = "[26.2,26.3)"
+deps.forge = "65.1.1"
+deps.forge_range = "[65,)"
+
+[neoforge."26.2"]
+mod.mc_compat = "[26.2,26.3)"
+deps.neoforge = "26.2.0.64"
+deps.neoforge_range = "[26.2,)"
+deps.fml_range = "[4,)"

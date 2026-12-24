@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CC",
+    "CC"
+  ],
+  "key": {
+    "C": "#c:dusts/coal"
+  },
+  "result": {
+    "id": "industriallegacy:carbon_fibre",
+    "count": 1
+  }
+}

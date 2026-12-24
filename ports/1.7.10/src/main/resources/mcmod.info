@@ -1,0 +1,16 @@
+[
+{
+  "modid": "industriallegacy",
+  "name": "Industrial Legacy",
+  "description": "Classic industrial tech for Forge: EU power, machines, ores and alloys, rebuilt from scratch.",
+  "version": "0.1.0",
+  "mcversion": "1.7.10",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Bryce"],
+  "credits": "Inspired by the classic IndustrialCraft 2 gameplay. All code and art are original.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

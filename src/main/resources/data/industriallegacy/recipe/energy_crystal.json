@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RRR",
+    "RDR",
+    "RRR"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "D": [
+      "minecraft:diamond",
+      "industriallegacy:industrial_diamond"
+    ]
+  },
+  "result": {
+    "id": "industriallegacy:energy_crystal",
+    "count": 1
+  }
+}

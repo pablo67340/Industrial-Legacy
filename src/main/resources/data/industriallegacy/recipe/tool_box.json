@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "C": "#c:chests/wooden",
+    "I": "#c:ingots/refined_iron"
+  },
+  "result": {
+    "id": "industriallegacy:tool_box",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "industriallegacy:bronze_block"
+    },
+    "inventory": {
+      "model": "industriallegacy:bronze_block"
+    }
+  }
+}

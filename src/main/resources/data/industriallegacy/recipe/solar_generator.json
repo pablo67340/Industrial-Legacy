@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CgC",
+    "gCg",
+    "cGc"
+  ],
+  "key": {
+    "C": "#c:dusts/coal",
+    "g": "minecraft:glass",
+    "c": "industriallegacy:circuit",
+    "G": "industriallegacy:generator"
+  },
+  "result": {
+    "id": "industriallegacy:solar_generator",
+    "count": 1
+  }
+}

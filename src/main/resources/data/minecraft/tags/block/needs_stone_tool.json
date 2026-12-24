@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "industriallegacy:tin_ore",
+    "industriallegacy:deepslate_tin_ore",
+    "industriallegacy:raw_tin_block",
+    "industriallegacy:tin_block",
+    "industriallegacy:bronze_block"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SPS",
+    "SPS"
+  ],
+  "key": {
+    "P": "industriallegacy:rubber_planks",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "industriallegacy:rubber_fence_gate",
+    "count": 1
+  }
+}

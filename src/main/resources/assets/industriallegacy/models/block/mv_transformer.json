@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/mv_transformer_side",
+    "north": "industriallegacy:block/mv_transformer_front",
+    "south": "industriallegacy:block/mv_transformer_side",
+    "east": "industriallegacy:block/mv_transformer_side",
+    "west": "industriallegacy:block/mv_transformer_side",
+    "up": "industriallegacy:block/mv_transformer_side",
+    "down": "industriallegacy:block/mv_transformer_side"
+  }
+}

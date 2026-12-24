@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "industriallegacy:item/bronze_pickaxe"
+  }
+}

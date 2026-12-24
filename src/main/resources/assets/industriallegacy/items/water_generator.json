@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "industriallegacy:block/water_generator"
+  }
+}

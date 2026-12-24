@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "industriallegacy:rubber_log",
+    "industriallegacy:rubber_wood",
+    "industriallegacy:stripped_rubber_log",
+    "industriallegacy:stripped_rubber_wood"
+  ]
+}

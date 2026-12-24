@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "#": "industriallegacy:coal_block",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "industriallegacy:coal_chunk",
+    "count": 1
+  }
+}

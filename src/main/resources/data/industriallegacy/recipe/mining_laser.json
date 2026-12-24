@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "Rcc",
+    "AAC",
+    " AA"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "c": "industriallegacy:energy_crystal",
+    "A": "industriallegacy:alloy",
+    "C": "industriallegacy:advanced_circuit"
+  },
+  "result": {
+    "id": "industriallegacy:mining_laser",
+    "count": 1
+  }
+}

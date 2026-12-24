@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LCL",
+    "LML",
+    "LAL"
+  ],
+  "key": {
+    "L": "industriallegacy:lapotron_crystal",
+    "C": "industriallegacy:advanced_circuit",
+    "M": "industriallegacy:mfe",
+    "A": "industriallegacy:advanced_machine"
+  },
+  "result": {
+    "id": "industriallegacy:mfsu",
+    "count": 1
+  }
+}

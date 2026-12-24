@@ -1,0 +1,208 @@
+# Every block and item in IC2 1.97 (Tekkit Classic): group | our registry name | Classic name.
+# Registry names follow IC2: Nostalgia where it has the item, so ic2: aliases keep working.
+resources | tin_ore | Tin Ore
+resources | uranium_ore | Uranium Ore
+resources | raw_uranium | Uranium Ore (item)
+resources | minecraft:copper_ore | Copper Ore
+resources | minecraft:copper_block | Copper Block
+resources | tin_block | Tin Block
+resources | bronze_block | Bronze Block
+resources | uranium_block | Uranium Block
+resources | refined_iron_ingot | Refined Iron
+resources | minecraft:copper_ingot | Copper
+resources | tin_ingot | Tin
+resources | bronze_ingot | Bronze
+resources | mixed_metal_ingot | Mixed Metal Ingot
+resources | uranium_ingot | Refined Uranium
+resources | coal_dust | Coal Dust
+resources | iron_dust | Iron Dust
+resources | small_iron_dust | Small Pile of Iron Dust
+resources | gold_dust | Gold Dust
+resources | copper_dust | Copper Dust
+resources | tin_dust | Tin Dust
+resources | bronze_dust | Bronze Dust
+resources | silver_dust | Silver Dust
+resources | clay_dust | Clay Dust
+resources | resin | Sticky Resin
+resources | rubber | Rubber
+resources | circuit | Electronic Circuit
+resources | advanced_circuit | Advanced Circuit
+resources | alloy | Advanced Alloy
+resources | carbon_fibre | Raw Carbon Fibre
+resources | carbon_mesh | Raw Carbon Mesh
+resources | carbon_plate | Carbon Plate
+resources | coal_ball | Coal Ball
+resources | coal_block | Compressed Coal Ball
+resources | coal_chunk | Coal Chunk
+resources | industrial_diamond | Industrial Diamond
+resources | iridium_ore | Iridium Ore
+resources | iridium | Iridium Plate
+resources | scrap | Scrap
+resources | scrap_box | Scrap Box
+resources | uu_matter | UU-Matter
+resources | coin | Industrial Credit
+resources | plant_ball | Plantball
+resources | compressed_plants | Compressed Plants
+resources | coal_fuel_dust | Hydrated Coal Dust
+resources | compressed_hydrated_coal | H. Coal
+resources | grin_powder | Grin Powder
+rubber trees | rubber_log | Rubber Wood
+rubber trees | rubber_sapling | Rubber Tree Sapling
+rubber trees | rubber_leaves | Rubber Tree Leaves
+machines | machine | Machine Block
+machines | advanced_machine | Advanced Machine Block
+machines | iron_furnace | Iron Furnace
+machines | electric_furnace | Electric Furnace
+machines | macerator | Macerator
+machines | extractor | Extractor
+machines | compressor | Compressor
+machines | recycler | Recycler
+machines | canner | Canning Machine
+machines | miner | Miner
+machines | mining_pipe | Mining Pipe
+machines | pump | Pump
+machines | magnetizer | Magnetizer
+machines | electrolyzer | Electrolyzer
+machines | induction_furnace | Induction Furnace
+machines | matter_generator | Mass Fabricator
+machines | terraformer | Terraformer
+machines | teleporter | Teleporter
+machines | tesla_coil | Tesla Coil
+machines | cropmatron | Crop-Matron
+machines | personal_chest | Personal Safe
+machines | trade_o_mat | Trade-O-Mat
+upgrades | overclocker_upgrade | Overclocker Upgrade
+upgrades | transformer_upgrade | Transformer Upgrade
+upgrades | energy_storage_upgrade | Energy Storage Upgrade
+generators | generator | Generator
+generators | geo_generator | Geothermal Generator
+generators | water_generator | Water Mill
+generators | solar_generator | Solar Panel
+generators | wind_generator | Wind Mill
+generators | nuclear_reactor | Nuclear Reactor
+generators | reactor_chamber | Reactor Chamber
+energy storage | batbox | BatBox (BatCell here)
+energy storage | mfe | MFE
+energy storage | mfsu | MFSU (MFS Unit here)
+energy storage | lv_transformer | LV-Transformer
+energy storage | mv_transformer | MV-Transformer
+energy storage | hv_transformer | HV-Transformer
+energy storage | single_use_battery | Single-Use Battery
+energy storage | re_battery | RE-Battery
+energy storage | energy_crystal | Energy Crystal
+energy storage | lapotron_crystal | Lapotron Crystal
+cables | copper_cable | Uninsulated Copper Cable
+cables | insulated_copper_cable | Copper Cable
+cables | gold_cable | Gold Cable
+cables | insulated_gold_cable | Insulated Gold Cable
+cables | double_insulated_gold_cable | 2xIns. Gold Cable
+cables | iron_cable | HV Cable
+cables | insulated_iron_cable | Insulated HV Cable
+cables | double_insulated_iron_cable | 2xIns. HV Cable
+cables | triple_insulated_iron_cable | 4xIns. HV Cable
+cables | glass_fibre_cable | Glass Fibre Cable
+cables | tin_cable | Ultra-Low-Current Cable
+cables | detector_cable | EU-Detector Cable
+cables | splitter_cable | EU-Splitter Cable
+nuclear | uranium_fuel_rod | Uranium Cell
+nuclear | coolant_cell | Coolant Cell
+nuclear | reactor_plating | Integrated Reactor Plating
+nuclear | heat_vent | Integrated Heat Disperser
+nuclear | depleted_isotope_fuel_rod | Depleted Isotope Cell
+nuclear | re_enriched_uranium | Re-Enriched Uranium Cell
+nuclear | near_depleted_uranium | Near-depleted Uranium Cell
+cells | empty_cell | Empty Cell
+cells | water_cell | Water Cell
+cells | lava_cell | Lava Cell
+cells | electrolyzed_water_cell | Electrolyzed Water Cell
+cells | hydration_cell | Hydration Cell
+cells | bio_cell | Bio Cell
+cells | biofuel_cell | Biofuel Cell
+cells | coal_cell | H. Coal Cell
+cells | coalfuel_cell | Coalfuel Cell
+cells | empty_fuel_can | (Empty) Fuel Can
+cells | filled_fuel_can | Filled Fuel Can
+cells | weed_ex_cell | Weed-EX
+building | reinforced_stone | Reinforced Stone
+building | reinforced_glass | Reinforced Glass
+building | reinforced_door | Reinforced Door
+building | iron_fence | Iron Fence
+building | scaffold | Scaffold
+building | iron_scaffold | Iron Scaffold
+building | luminator | Luminator
+building | foam | Construction Foam
+building | pellet | CF Pellet
+building | foam_sprayer | CF Sprayer
+building | rubber_sheet | Rubber Sheet
+explosives | itnt | Industrial TNT
+explosives | nuke | Nuke
+explosives | dynamite | Dynamite
+explosives | sticky_dynamite | Sticky Dynamite
+explosives | dynamite_remote | Dynamite-O-Mote
+tools | treetap | Treetap
+tools | electric_treetap | Electric Treetap
+tools | wrench | Wrench
+tools | electric_wrench | Electric Wrench
+tools | cutter | Insulation Cutter
+tools | tool_box | Tool Box
+tools | painter | Painter
+tools | meter | EU-Reader
+tools | scanner | OD Scanner
+tools | advanced_scanner | OV Scanner
+tools | drill | Mining Drill
+tools | diamond_drill | Diamond Drill
+tools | chainsaw | Chainsaw
+tools | electric_hoe | Electric Hoe
+tools | mining_laser | Mining Laser
+tools | nano_saber | Nano Saber
+tools | frequency_transmitter | Frequency Transmitter
+tools | bronze_pickaxe | Bronze Pickaxe
+tools | bronze_axe | Bronze Axe
+tools | bronze_sword | Bronze Sword
+tools | bronze_shovel | Bronze Shovel
+tools | bronze_hoe | Bronze Hoe
+armor | bronze_helmet | Bronze Helmet
+armor | bronze_chestplate | Bronze Chestplate
+armor | bronze_leggings | Bronze Legs
+armor | bronze_boots | Bronze Boots
+armor | rubber_boots | Rubber Boots
+armor | alloy_chestplate | Composite Vest
+armor | nano_helmet | NanoSuit Helmet
+armor | nano_chestplate | NanoSuit Bodyarmor
+armor | nano_leggings | NanoSuit Leggings
+armor | nano_boots | NanoSuit Boots
+armor | quantum_helmet | QuantumSuit Helmet
+armor | quantum_chestplate | QuantumSuit Bodyarmor
+armor | quantum_leggings | QuantumSuit Leggings
+armor | quantum_boots | QuantumSuit Boots
+armor | jetpack | Jetpack
+armor | jetpack_electric | Electric Jetpack
+armor | batpack | BatPack
+armor | lappack | Lappack
+armor | cf_pack | CF Backpack
+armor | solar_helmet | Solar Helmet
+armor | static_boots | Static Boots
+terraformer | blank_tfbp | TFBP - Empty
+terraformer | cultivation_tfbp | TFBP - Cultivation
+terraformer | irrigation_tfbp | TFBP - Irrigation
+terraformer | desertification_tfbp | TFBP - Desertification
+terraformer | chilling_tfbp | TFBP - Chilling
+terraformer | flatification_tfbp | TFBP - Flatification
+terraformer | mushroom_tfbp | TFBP - Mushroom
+crops | crop_stick | Crop
+crops | crop_seed_bag | Unknown Seeds
+crops | crop_analyzer | Cropnalyzer
+crops | fertilizer | Fertilizer
+crops | terra_wart_crop | Terra Wart
+crops | coffee_crop | Coffee Beans
+crops | hops_crop | Hops
+food | coffee_powder | Coffee Powder
+food | empty_mug | Stone Mug
+food | cold_coffee_mug | Cold Coffee
+food | dark_coffee_mug | Dark Coffee
+food | coffee_mug | Coffee
+food | tin_can | Tin Can
+food | filled_tin_can | (Filled) Tin Can
+compact solars (addon) | lv_solar_array | Low Voltage Solar Array
+compact solars (addon) | mv_solar_array | Medium Voltage Solar Array
+compact solars (addon) | hv_solar_array | High Voltage Solar Array

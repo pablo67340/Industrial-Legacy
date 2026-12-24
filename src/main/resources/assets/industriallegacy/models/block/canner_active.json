@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/canner_side",
+    "north": "industriallegacy:block/canner_front_active",
+    "south": "industriallegacy:block/canner_side",
+    "east": "industriallegacy:block/canner_side",
+    "west": "industriallegacy:block/canner_side",
+    "up": "industriallegacy:block/canner_top",
+    "down": "industriallegacy:block/canner_bottom"
+  }
+}

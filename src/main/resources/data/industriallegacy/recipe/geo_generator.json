@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "gCg",
+    "gCg",
+    "IGI"
+  ],
+  "key": {
+    "g": "minecraft:glass",
+    "C": "industriallegacy:empty_cell",
+    "I": "#c:ingots/refined_iron",
+    "G": "industriallegacy:generator"
+  },
+  "result": {
+    "id": "industriallegacy:geo_generator",
+    "count": 1
+  }
+}

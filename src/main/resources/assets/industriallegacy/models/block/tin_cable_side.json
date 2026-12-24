@@ -1,0 +1,68 @@
+{
+  "textures": {
+    "cable": "industriallegacy:block/tin_cable",
+    "end": "industriallegacy:block/tin_cable_end",
+    "particle": "industriallegacy:block/tin_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        6.0,
+        6.0,
+        0
+      ],
+      "to": [
+        10.0,
+        10.0,
+        6.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#end",
+          "uv": [
+            6.0,
+            6.0,
+            10.0,
+            10.0
+          ]
+        },
+        "east": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            6.0,
+            6.0,
+            10.0
+          ]
+        },
+        "west": {
+          "texture": "#cable",
+          "uv": [
+            0,
+            6.0,
+            6.0,
+            10.0
+          ]
+        },
+        "up": {
+          "texture": "#cable",
+          "uv": [
+            6.0,
+            0,
+            10.0,
+            6.0
+          ]
+        },
+        "down": {
+          "texture": "#cable",
+          "uv": [
+            6.0,
+            0,
+            10.0,
+            6.0
+          ]
+        }
+      }
+    }
+  ]
+}

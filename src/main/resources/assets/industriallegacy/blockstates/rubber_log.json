@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "axis=x,state=plain": {
+      "model": "industriallegacy:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,state=dry_north": {
+      "model": "industriallegacy:block/rubber_log_dry"
+    },
+    "axis=x,state=dry_south": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 180
+    },
+    "axis=x,state=dry_west": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 270
+    },
+    "axis=x,state=dry_east": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 90
+    },
+    "axis=x,state=wet_north": {
+      "model": "industriallegacy:block/rubber_log_wet"
+    },
+    "axis=x,state=wet_south": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 180
+    },
+    "axis=x,state=wet_west": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 270
+    },
+    "axis=x,state=wet_east": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 90
+    },
+    "axis=y,state=plain": {
+      "model": "industriallegacy:block/rubber_log"
+    },
+    "axis=y,state=dry_north": {
+      "model": "industriallegacy:block/rubber_log_dry"
+    },
+    "axis=y,state=dry_south": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 180
+    },
+    "axis=y,state=dry_west": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 270
+    },
+    "axis=y,state=dry_east": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 90
+    },
+    "axis=y,state=wet_north": {
+      "model": "industriallegacy:block/rubber_log_wet"
+    },
+    "axis=y,state=wet_south": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 180
+    },
+    "axis=y,state=wet_west": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 270
+    },
+    "axis=y,state=wet_east": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 90
+    },
+    "axis=z,state=plain": {
+      "model": "industriallegacy:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,state=dry_north": {
+      "model": "industriallegacy:block/rubber_log_dry"
+    },
+    "axis=z,state=dry_south": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 180
+    },
+    "axis=z,state=dry_west": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 270
+    },
+    "axis=z,state=dry_east": {
+      "model": "industriallegacy:block/rubber_log_dry",
+      "y": 90
+    },
+    "axis=z,state=wet_north": {
+      "model": "industriallegacy:block/rubber_log_wet"
+    },
+    "axis=z,state=wet_south": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 180
+    },
+    "axis=z,state=wet_west": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 270
+    },
+    "axis=z,state=wet_east": {
+      "model": "industriallegacy:block/rubber_log_wet",
+      "y": 90
+    }
+  }
+}

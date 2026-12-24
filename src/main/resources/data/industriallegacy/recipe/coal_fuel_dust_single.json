@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:dusts/coal",
+    "minecraft:water_bucket"
+  ],
+  "result": {
+    "id": "industriallegacy:coal_fuel_dust",
+    "count": 1
+  }
+}

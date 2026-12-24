@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TTT"
+  ],
+  "key": {
+    "T": "#c:ingots/tin"
+  },
+  "result": {
+    "id": "industriallegacy:tin_cable",
+    "count": 9
+  }
+}

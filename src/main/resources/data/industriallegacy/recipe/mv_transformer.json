@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C",
+    "M",
+    "C"
+  ],
+  "key": {
+    "C": "industriallegacy:double_insulated_gold_cable",
+    "M": "industriallegacy:machine"
+  },
+  "result": {
+    "id": "industriallegacy:mv_transformer",
+    "count": 1
+  }
+}

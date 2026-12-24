@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "industriallegacy:tin_ore"
+    },
+    "inventory": {
+      "model": "industriallegacy:tin_ore"
+    }
+  }
+}

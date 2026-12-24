@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    " s ",
+    "s s"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "s": "minecraft:stick"
+  },
+  "result": {
+    "id": "industriallegacy:scaffold",
+    "count": 16
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "industriallegacy:uranium_ore",
+    "industriallegacy:deepslate_uranium_ore",
+    "industriallegacy:raw_uranium_block",
+    "industriallegacy:silver_block",
+    "industriallegacy:uranium_block",
+    "industriallegacy:reinforced_stone",
+    "industriallegacy:reinforced_door"
+  ]
+}

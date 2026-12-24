@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "industriallegacy:uranium_block"
+    }
+  ],
+  "result": {
+    "item": "industriallegacy:uranium_ingot",
+    "count": 9
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CWC",
+    "CCC"
+  ],
+  "key": {
+    "C": "#c:dusts/coal",
+    "W": "industriallegacy:water_cell"
+  },
+  "result": {
+    "id": "industriallegacy:coal_fuel_dust",
+    "count": 8
+  }
+}

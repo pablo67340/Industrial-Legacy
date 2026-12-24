@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "WEW"
+  ],
+  "key": {
+    "C": "industriallegacy:coolant_cell",
+    "W": "industriallegacy:insulated_copper_cable",
+    "E": "industriallegacy:circuit"
+  },
+  "result": {
+    "id": "industriallegacy:overclocker_upgrade",
+    "count": 1
+  }
+}

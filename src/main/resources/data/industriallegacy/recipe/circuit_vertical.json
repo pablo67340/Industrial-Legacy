@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CRC",
+    "CIC",
+    "CRC"
+  ],
+  "key": {
+    "C": "industriallegacy:insulated_copper_cable",
+    "R": "minecraft:redstone",
+    "I": "#c:ingots/refined_iron"
+  },
+  "result": {
+    "id": "industriallegacy:circuit",
+    "count": 1
+  }
+}

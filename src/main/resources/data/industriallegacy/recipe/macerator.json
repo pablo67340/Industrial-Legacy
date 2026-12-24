@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "FFF",
+    "SMS",
+    " C "
+  ],
+  "key": {
+    "F": "minecraft:flint",
+    "S": "minecraft:cobblestone",
+    "M": "industriallegacy:machine",
+    "C": "industriallegacy:circuit"
+  },
+  "result": {
+    "id": "industriallegacy:macerator",
+    "count": 1
+  }
+}

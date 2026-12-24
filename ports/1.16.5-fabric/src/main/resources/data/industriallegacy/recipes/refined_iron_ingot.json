@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "group": "refined_iron_ingot",
+  "ingredient": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": "industriallegacy:refined_iron_ingot",
+  "experience": 0.0,
+  "cookingtime": 200
+}

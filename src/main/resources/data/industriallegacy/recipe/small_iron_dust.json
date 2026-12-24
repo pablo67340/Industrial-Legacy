@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CTC",
+    "TCT",
+    "CTC"
+  ],
+  "key": {
+    "C": "#c:dusts/copper",
+    "T": "#c:dusts/tin"
+  },
+  "result": {
+    "id": "industriallegacy:small_iron_dust",
+    "count": 1
+  }
+}

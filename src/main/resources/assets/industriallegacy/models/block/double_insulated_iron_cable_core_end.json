@@ -1,0 +1,32 @@
+{
+  "textures": {
+    "cable": "industriallegacy:block/double_insulated_iron_cable",
+    "end": "industriallegacy:block/double_insulated_iron_cable_end",
+    "particle": "industriallegacy:block/double_insulated_iron_cable"
+  },
+  "elements": [
+    {
+      "from": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "to": [
+        13.0,
+        13.0,
+        13.0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#end",
+          "uv": [
+            3.0,
+            3.0,
+            13.0,
+            13.0
+          ]
+        }
+      }
+    }
+  ]
+}

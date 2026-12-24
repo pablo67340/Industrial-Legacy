@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:raw_materials/uranium"
+  },
+  "result": {
+    "id": "industriallegacy:raw_uranium_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "group": "uranium_ingot",
+  "ingredient": {
+    "item": "industriallegacy:uranium_ore"
+  },
+  "result": "industriallegacy:uranium_ingot",
+  "experience": 0.5,
+  "cookingtime": 100
+}

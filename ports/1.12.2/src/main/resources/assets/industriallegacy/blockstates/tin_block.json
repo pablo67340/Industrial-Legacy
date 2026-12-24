@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "industriallegacy:tin_block"
+    },
+    "inventory": {
+      "model": "industriallegacy:tin_block"
+    }
+  }
+}

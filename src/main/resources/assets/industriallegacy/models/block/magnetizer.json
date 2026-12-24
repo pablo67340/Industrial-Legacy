@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/magnetizer_side",
+    "north": "industriallegacy:block/magnetizer_side",
+    "south": "industriallegacy:block/magnetizer_side",
+    "east": "industriallegacy:block/magnetizer_side",
+    "west": "industriallegacy:block/magnetizer_side",
+    "up": "industriallegacy:block/magnetizer_top",
+    "down": "industriallegacy:block/magnetizer_top"
+  }
+}

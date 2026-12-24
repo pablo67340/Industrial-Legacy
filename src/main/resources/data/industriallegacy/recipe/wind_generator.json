@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    " G ",
+    "I I"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "industriallegacy:generator"
+  },
+  "result": {
+    "id": "industriallegacy:wind_generator",
+    "count": 1
+  }
+}

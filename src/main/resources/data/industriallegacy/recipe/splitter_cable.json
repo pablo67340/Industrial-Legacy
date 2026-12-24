@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " R ",
+    "ILI",
+    " R "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "I": "industriallegacy:triple_insulated_iron_cable",
+    "L": "minecraft:lever"
+  },
+  "result": {
+    "id": "industriallegacy:splitter_cable",
+    "count": 1
+  }
+}

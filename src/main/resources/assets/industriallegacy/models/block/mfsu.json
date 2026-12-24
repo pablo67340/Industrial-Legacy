@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/mfsu_side",
+    "north": "industriallegacy:block/mfsu_front",
+    "south": "industriallegacy:block/mfsu_side",
+    "east": "industriallegacy:block/mfsu_side",
+    "west": "industriallegacy:block/mfsu_side",
+    "up": "industriallegacy:block/mfsu_side",
+    "down": "industriallegacy:block/mfsu_side"
+  }
+}

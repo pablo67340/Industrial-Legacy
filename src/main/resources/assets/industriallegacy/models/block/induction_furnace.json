@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "industriallegacy:block/induction_furnace_side",
+    "north": "industriallegacy:block/induction_furnace_front",
+    "south": "industriallegacy:block/induction_furnace_side",
+    "east": "industriallegacy:block/induction_furnace_side",
+    "west": "industriallegacy:block/induction_furnace_side",
+    "up": "industriallegacy:block/induction_furnace_top",
+    "down": "industriallegacy:block/induction_furnace_top"
+  }
+}

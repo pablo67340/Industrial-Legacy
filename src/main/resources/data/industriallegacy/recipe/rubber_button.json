@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "industriallegacy:rubber_planks"
+  ],
+  "result": {
+    "id": "industriallegacy:rubber_button",
+    "count": 1
+  }
+}

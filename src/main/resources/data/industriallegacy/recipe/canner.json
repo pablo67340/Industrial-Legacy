@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TCT",
+    "TMT",
+    "TTT"
+  ],
+  "key": {
+    "T": "#c:ingots/tin",
+    "C": "industriallegacy:circuit",
+    "M": "industriallegacy:machine"
+  },
+  "result": {
+    "id": "industriallegacy:canner",
+    "count": 1
+  }
+}

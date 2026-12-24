@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "#c:raw_materials/tin"
+  },
+  "result": {
+    "id": "industriallegacy:raw_tin_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "S S",
+    "SMS",
+    "SCS"
+  ],
+  "key": {
+    "S": "minecraft:stone",
+    "M": "industriallegacy:machine",
+    "C": "industriallegacy:circuit"
+  },
+  "result": {
+    "id": "industriallegacy:compressor",
+    "count": 1
+  }
+}

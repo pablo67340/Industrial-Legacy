@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "active=false,facing=north": {
+      "model": "industriallegacy:block/pump"
+    },
+    "active=true,facing=north": {
+      "model": "industriallegacy:block/pump_active"
+    },
+    "active=false,facing=east": {
+      "model": "industriallegacy:block/pump",
+      "y": 90
+    },
+    "active=true,facing=east": {
+      "model": "industriallegacy:block/pump_active",
+      "y": 90
+    },
+    "active=false,facing=south": {
+      "model": "industriallegacy:block/pump",
+      "y": 180
+    },
+    "active=true,facing=south": {
+      "model": "industriallegacy:block/pump_active",
+      "y": 180
+    },
+    "active=false,facing=west": {
+      "model": "industriallegacy:block/pump",
+      "y": 270
+    },
+    "active=true,facing=west": {
+      "model": "industriallegacy:block/pump_active",
+      "y": 270
+    },
+    "active=false,facing=up": {
+      "model": "industriallegacy:block/pump"
+    },
+    "active=true,facing=up": {
+      "model": "industriallegacy:block/pump_active"
+    },
+    "active=false,facing=down": {
+      "model": "industriallegacy:block/pump"
+    },
+    "active=true,facing=down": {
+      "model": "industriallegacy:block/pump_active"
+    }
+  }
+}
